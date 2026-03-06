@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>특수문자 모음 · 이모지 복사 | CharMap</title>
+  <meta name="description" content="특수문자, 이모지, 이모티콘, 화살표, 별 등 다양한 기호를 클릭 한 번으로 복사하세요. 한글 검색과 AI 추천 기능을 제공합니다.">
+  <meta name="keywords" content="특수문자 모음, 특수문자 복사, 이모지 모음, 이모지 복사, 화살표 특수문자, 별 특수문자, 특수기호">
+  <meta property="og:title" content="특수문자 모음 · 이모지 복사 | CharMap">
+  <meta property="og:description" content="특수문자, 이모지, 이모티콘을 클릭 한 번으로 복사하세요. 한글 검색과 AI 추천 기능.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://charmap.github.io/">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "CharMap - 특수문자 모음",
+    "description": "특수문자, 이모지, 이모티콘을 클릭 한 번으로 복사하세요",
+    "applicationCategory": "UtilityApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "inLanguage": "ko"
+  }
+  </script>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span>⌨</span> CharMap</a>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="메뉴">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="active">홈</a>
+        <a href="emoji.html">이모지</a>
+        <a href="emoticon.html">이모티콘</a>
+        <a href="symbols.html">기호</a>
+        <a href="hangul.html">한글</a>
+        <a href="font-converter.html">글꼴변환</a>
+        <a href="ascii-art.html">아스키아트</a>
+        <a href="recommend.html">AI추천</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="다크모드">🌙</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main">
+    <!-- Hero -->
+    <div class="page-header">
+      <h1>특수문자 · 이모지 모음</h1>
+      <p>클릭 한 번으로 복사하세요. 한글로 검색하고, AI가 추천해드립니다.</p>
+    </div>
+
+    <!-- Search -->
+    <div class="search-container">
+      <input type="text" class="search-input" id="search-input" placeholder="검색: 하트, heart, ㅎㅌ..." autocomplete="off">
+      <span class="search-icon">🔍</span>
+    </div>
+
+    <!-- Ad Slot: Top -->
+    <div class="ad-slot" id="ad-top"></div>
+
+    <!-- Recent -->
+    <div class="section-bar" id="recent-section">
+      <h3>⏱ 최근 사용</h3>
+      <div class="char-row" id="recent-chars">
+        <span class="empty-msg">아직 복사한 문자가 없습니다</span>
+      </div>
+    </div>
+
+    <!-- Hub Cards -->
+    <div class="hub-grid">
+      <a href="emoji.html" class="hub-card">
+        <div class="hub-icon">😊</div>
+        <h3>이모지</h3>
+        <p>표정, 동물, 음식, 여행 등 유니코드 이모지 전체</p>
+      </a>
+      <a href="emoticon.html" class="hub-card">
+        <div class="hub-icon">¯\_(ツ)_/¯</div>
+        <h3>이모티콘</h3>
+        <p>텍스트로 만든 재미있는 이모티콘 모음</p>
+      </a>
+      <a href="symbols.html" class="hub-card">
+        <div class="hub-icon">★</div>
+        <h3>기호</h3>
+        <p>화살표, 수학, 도형, 별, 통화 기호 등</p>
+      </a>
+      <a href="hangul.html" class="hub-card">
+        <div class="hub-icon">㉠</div>
+        <h3>한글 특수문자</h3>
+        <p>자음모음, 원문자, 괄호문자, 단위 기호</p>
+      </a>
+      <a href="font-converter.html" class="hub-card">
+        <div class="hub-icon">𝔸</div>
+        <h3>글꼴 변환기</h3>
+        <p>텍스트를 유니코드 특수 글꼴로 변환</p>
+      </a>
+      <a href="ascii-art.html" class="hub-card">
+        <div class="hub-icon">♡</div>
+        <h3>아스키아트</h3>
+        <p>텍스트로 만든 귀여운 그림 모음</p>
+      </a>
+      <a href="recommend.html" class="hub-card">
+        <div class="hub-icon">🤖</div>
+        <h3>AI 추천</h3>
+        <p>상황별 이모지 세트 추천. "축하", "사랑" 등 입력</p>
+      </a>
+    </div>
+
+    <!-- Popular Characters -->
+    <div class="popular-section">
+      <h2>인기 특수문자</h2>
+      <div class="char-grid" id="popular-grid"></div>
+    </div>
+
+    <!-- Ad Slot: Bottom -->
+    <div class="ad-slot" id="ad-bottom"></div>
+  </main>
+
+  <footer class="footer">
+    <p>CharMap — 특수문자 · 이모지 검색 &amp; 복사 도구</p>
+    <p>클릭하면 자동으로 클립보드에 복사됩니다</p>
+  </footer>
+
+  <script src="js/data-loader.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    // Popular characters
+    const popularChars = [
+      {char:'❤️',name_ko:'빨간 하트'},{char:'★',name_ko:'별'},{char:'☆',name_ko:'빈 별'},
+      {char:'→',name_ko:'오른쪽 화살표'},{char:'←',name_ko:'왼쪽 화살표'},{char:'↑',name_ko:'위 화살표'},
+      {char:'↓',name_ko:'아래 화살표'},{char:'✔',name_ko:'체크'},{char:'✕',name_ko:'엑스'},
+      {char:'●',name_ko:'검은 원'},{char:'○',name_ko:'흰 원'},{char:'■',name_ko:'검은 사각'},
+      {char:'□',name_ko:'흰 사각'},{char:'▲',name_ko:'삼각형'},{char:'▼',name_ko:'역삼각'},
+      {char:'◆',name_ko:'다이아몬드'},{char:'♡',name_ko:'하트'},{char:'♥',name_ko:'검은 하트'},
+      {char:'♠',name_ko:'스페이드'},{char:'♣',name_ko:'클럽'},{char:'♦',name_ko:'다이아'},
+      {char:'♪',name_ko:'음표'},{char:'♬',name_ko:'겹음표'},{char:'✨',name_ko:'반짝'},
+      {char:'©',name_ko:'저작권'},{char:'®',name_ko:'등록상표'},{char:'™',name_ko:'상표'},
+      {char:'°',name_ko:'도'},{char:'±',name_ko:'플러스마이너스'},{char:'×',name_ko:'곱하기'},
+      {char:'÷',name_ko:'나누기'},{char:'∞',name_ko:'무한대'},
+      {char:'😊',name_ko:'미소'},{char:'😂',name_ko:'웃음 눈물'},{char:'🥰',name_ko:'사랑스러운'},
+      {char:'👍',name_ko:'엄지 척'},{char:'🙏',name_ko:'감사'},{char:'💪',name_ko:'힘'},
+      {char:'🔥',name_ko:'불'},{char:'✅',name_ko:'체크완료'}
+    ];
+    renderCharGrid('popular-grid', popularChars);
+
+    // Global search on index
+    const searchInput = document.getElementById('search-input');
+    if (searchInput) {
+      searchInput.addEventListener('input', debounce(async () => {
+        const q = searchInput.value.trim();
+        if (!q) {
+          renderCharGrid('popular-grid', popularChars);
+          return;
+        }
+        // Load all data and search
+        const data = await DataLoader.loadMultiple(['emoji', 'symbols', 'hangul']);
+        const all = [...(data.emoji || []), ...(data.symbols || []), ...(data.hangul || [])];
+        const results = SearchEngine.search(all, q);
+        renderCharGrid('popular-grid', results.slice(0, 80));
+      }, 200));
+    }
+  </script>
+</body>
+</html>

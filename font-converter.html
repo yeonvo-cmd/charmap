@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>글꼴 변환기 · 특수 글꼴 생성 | CharMap</title>
+  <meta name="description" content="텍스트를 유니코드 특수 글꼴로 변환하세요. Bold, Italic, Script, Double-struck 등 다양한 스타일.">
+  <meta name="keywords" content="글꼴 변환, 특수 글꼴, 유니코드 글꼴, 인스타 글꼴, 텍스트 변환">
+  <meta property="og:title" content="글꼴 변환기 · 특수 글꼴 생성 | CharMap">
+  <meta property="og:description" content="텍스트를 유니코드 특수 글꼴로 변환하세요.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://charmap.github.io/font-converter.html">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebPage","name":"글꼴 변환기","description":"텍스트를 유니코드 특수 글꼴로 변환하세요"}
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span>⌨</span> CharMap</a>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="메뉴">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">홈</a>
+        <a href="emoji.html">이모지</a>
+        <a href="emoticon.html">이모티콘</a>
+        <a href="symbols.html">기호</a>
+        <a href="hangul.html">한글</a>
+        <a href="font-converter.html" class="active">글꼴변환</a>
+        <a href="ascii-art.html">아스키아트</a>
+        <a href="recommend.html">AI추천</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="다크모드">🌙</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="page-header">
+      <h1>글꼴 변환기</h1>
+      <p>텍스트를 입력하면 다양한 유니코드 특수 글꼴로 변환됩니다</p>
+    </div>
+
+    <div class="ad-slot" id="ad-top"></div>
+
+    <div class="converter-container">
+      <input type="text" class="converter-input" id="converter-input" placeholder="변환할 텍스트를 입력하세요 (영문/숫자)" value="Hello World" autocomplete="off">
+      <div class="font-results" id="font-results"></div>
+    </div>
+
+    <div class="ad-slot" id="ad-bottom"></div>
+  </main>
+
+  <footer class="footer">
+    <p>CharMap — 특수문자 · 이모지 검색 &amp; 복사 도구</p>
+    <p>클릭하면 자동으로 클립보드에 복사됩니다</p>
+  </footer>
+
+  <script src="js/data-loader.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    // Unicode font conversion maps
+    const fontMaps = {
+      'Bold': { offset: 0x1D400, digitOffset: 0x1D7CE, name: '𝐁𝐨𝐥𝐝' },
+      'Italic': { offset: 0x1D434, digitOffset: null, name: '𝐼𝑡𝑎𝑙𝑖𝑐' },
+      'Bold Italic': { offset: 0x1D468, digitOffset: null, name: '𝑩𝒐𝒍𝒅 𝑰𝒕𝒂𝒍𝒊𝒄' },
+      'Script': { offset: 0x1D49C, digitOffset: null, name: '𝒮𝒸𝓇𝒾𝓅𝓉' },
+      'Bold Script': { offset: 0x1D4D0, digitOffset: null, name: '𝓑𝓸𝓵𝓭 𝓢𝓬𝓻𝓲𝓹𝓽' },
+      'Fraktur': { offset: 0x1D504, digitOffset: null, name: '𝔉𝔯𝔞𝔨𝔱𝔲𝔯' },
+      'Double-struck': { offset: 0x1D538, digitOffset: 0x1D7D8, name: '𝔻𝕠𝕦𝕓𝕝𝕖' },
+      'Sans-serif': { offset: 0x1D5A0, digitOffset: 0x1D7E2, name: '𝖲𝖺𝗇𝗌' },
+      'Sans Bold': { offset: 0x1D5D4, digitOffset: 0x1D7EC, name: '𝗦𝗮𝗻𝘀 𝗕𝗼𝗹𝗱' },
+      'Sans Italic': { offset: 0x1D608, digitOffset: null, name: '𝘚𝘢𝘯𝘴 𝘐𝘵𝘢𝘭𝘪𝘤' },
+      'Sans Bold Italic': { offset: 0x1D63C, digitOffset: null, name: '𝙎𝙖𝙣𝙨 𝘽𝙄' },
+      'Monospace': { offset: 0x1D670, digitOffset: 0x1D7F6, name: '𝙼𝚘𝚗𝚘' },
+    };
+
+    // Special cases for certain characters
+    const specialChars = {
+      'Script': { 'B': '\u212C', 'E': '\u2130', 'F': '\u2131', 'H': '\u210B', 'I': '\u2110', 'L': '\u2112', 'M': '\u2133', 'R': '\u211B', 'e': '\u212F', 'g': '\u210A', 'o': '\u2134' },
+      'Fraktur': { 'C': '\u212D', 'H': '\u210C', 'I': '\u2111', 'R': '\u211C', 'Z': '\u2128' },
+      'Double-struck': { 'C': '\u2102', 'H': '\u210D', 'N': '\u2115', 'P': '\u2119', 'Q': '\u211A', 'R': '\u211D', 'Z': '\u2124' },
+    };
+
+    function convertChar(ch, fontName, map) {
+      // Check special chars first
+      if (specialChars[fontName] && specialChars[fontName][ch]) {
+        return specialChars[fontName][ch];
+      }
+
+      const code = ch.charCodeAt(0);
+
+      // Uppercase A-Z
+      if (code >= 65 && code <= 90) {
+        return String.fromCodePoint(map.offset + (code - 65));
+      }
+      // Lowercase a-z
+      if (code >= 97 && code <= 122) {
+        return String.fromCodePoint(map.offset + 26 + (code - 97));
+      }
+      // Digits 0-9
+      if (code >= 48 && code <= 57 && map.digitOffset) {
+        return String.fromCodePoint(map.digitOffset + (code - 48));
+      }
+      return ch;
+    }
+
+    function convertText(text, fontName) {
+      const map = fontMaps[fontName];
+      if (!map) return text;
+      return [...text].map(ch => convertChar(ch, fontName, map)).join('');
+    }
+
+    // Additional text styles (non-offset based)
+    const additionalStyles = {
+      'Circled': (text) => [...text].map(ch => {
+        const code = ch.charCodeAt(0);
+        if (code >= 65 && code <= 90) return String.fromCodePoint(0x24B6 + code - 65);
+        if (code >= 97 && code <= 122) return String.fromCodePoint(0x24D0 + code - 97);
+        if (code >= 49 && code <= 57) return String.fromCodePoint(0x2460 + code - 49); // 1-9
+        if (code === 48) return '\u24EA'; // 0
+        return ch;
+      }).join(''),
+
+      'Squared': (text) => [...text].map(ch => {
+        const code = ch.charCodeAt(0);
+        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1F130 + code - 65);
+        return ch.toUpperCase();
+      }).join(''),
+
+      'Fullwidth': (text) => [...text].map(ch => {
+        const code = ch.charCodeAt(0);
+        if (code >= 33 && code <= 126) return String.fromCodePoint(0xFF01 + code - 33);
+        if (code === 32) return '\u3000';
+        return ch;
+      }).join(''),
+
+      'Upside Down': (text) => {
+        const map = {'a':'ɐ','b':'q','c':'ɔ','d':'p','e':'ǝ','f':'ɟ','g':'ƃ','h':'ɥ','i':'ᴉ','j':'ɾ','k':'ʞ','l':'l','m':'ɯ','n':'u','o':'o','p':'d','q':'b','r':'ɹ','s':'s','t':'ʇ','u':'n','v':'ʌ','w':'ʍ','x':'x','y':'ʎ','z':'z',
+          'A':'∀','B':'q','C':'Ɔ','D':'p','E':'Ǝ','F':'Ⅎ','G':'פ','H':'H','I':'I','J':'ſ','K':'ʞ','L':'˥','M':'W','N':'N','O':'O','P':'Ԁ','Q':'Q','R':'ɹ','S':'S','T':'┴','U':'∩','V':'Λ','W':'M','X':'X','Y':'⅄','Z':'Z',
+          '1':'Ɩ','2':'ᄅ','3':'Ɛ','4':'ㄣ','5':'ϛ','6':'9','7':'ㄥ','8':'8','9':'6','0':'0',
+          '.':'˙',',':'\'','\'':',','?':'¿','!':'¡','(':')',')':'('};
+        return [...text].map(ch => map[ch] || ch).reverse().join('');
+      },
+
+      'Strikethrough': (text) => [...text].map(ch => ch + '\u0336').join(''),
+      'Underline': (text) => [...text].map(ch => ch + '\u0332').join(''),
+    };
+
+    function renderResults(text) {
+      const container = document.getElementById('font-results');
+      if (!text.trim()) {
+        container.innerHTML = '<p style="text-align:center;color:var(--text-muted);padding:24px;">텍스트를 입력하세요</p>';
+        return;
+      }
+
+      let html = '';
+
+      // Offset-based fonts
+      for (const [name, map] of Object.entries(fontMaps)) {
+        const converted = convertText(text, name);
+        html += `<div class="font-result-card">
+          <span class="font-result-label">${name}</span>
+          <span class="font-result-text">${converted}</span>
+          <button class="copy-btn" onclick="copyToClipboard('${converted.replace(/'/g, "\\'")}')">복사</button>
+        </div>`;
+      }
+
+      // Additional styles
+      for (const [name, fn] of Object.entries(additionalStyles)) {
+        const converted = fn(text);
+        const safeId = 'font-' + name.replace(/\s+/g, '-').toLowerCase();
+        html += `<div class="font-result-card">
+          <span class="font-result-label">${name}</span>
+          <span class="font-result-text" id="${safeId}">${converted}</span>
+          <button class="copy-btn" data-target="${safeId}">복사</button>
+        </div>`;
+      }
+
+      container.innerHTML = html;
+    }
+
+    // Delegated click handler for copy buttons with data-target
+    document.getElementById('font-results').addEventListener('click', (e) => {
+      const btn = e.target.closest('.copy-btn[data-target]');
+      if (!btn) return;
+      const target = document.getElementById(btn.dataset.target);
+      if (target) copyToClipboard(target.textContent);
+    });
+
+    // Init
+    const input = document.getElementById('converter-input');
+    input.addEventListener('input', () => renderResults(input.value));
+    renderResults(input.value);
+  </script>
+</body>
+</html>

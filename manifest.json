@@ -1,0 +1,10 @@
+{
+  "name": "CharMap - 특수문자 모음",
+  "short_name": "CharMap",
+  "description": "특수문자, 이모지, 이모티콘을 클릭 한 번으로 복사하세요",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAFA",
+  "theme_color": "#6366F1",
+  "lang": "ko"
+}

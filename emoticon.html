@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>텍스트 이모티콘 모음 · 카카오톡 이모티콘 | CharMap</title>
+  <meta name="description" content="¯\_(ツ)_/¯, (╯°□°）╯ 등 재미있는 텍스트 이모티콘을 클릭 한 번으로 복사하세요.">
+  <meta name="keywords" content="텍스트 이모티콘, 카카오톡 이모티콘, 얼굴 이모티콘, 특수문자 이모티콘">
+  <meta property="og:title" content="텍스트 이모티콘 모음 · 카카오톡 이모티콘 | CharMap">
+  <meta property="og:description" content="¯\_(ツ)_/¯, (╯°□°）╯ 등 재미있는 텍스트 이모티콘을 클릭 한 번으로 복사하세요.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://charmap.github.io/emoticon.html">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "텍스트 이모티콘 모음",
+    "description": "¯\\_(ツ)_/¯, (╯°□°）╯ 등 재미있는 텍스트 이모티콘을 클릭 한 번으로 복사하세요.",
+    "url": "https://charmap.github.io/emoticon.html",
+    "inLanguage": "ko"
+  }
+  </script>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span>⌨</span> CharMap</a>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="메뉴">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">홈</a>
+        <a href="emoji.html">이모지</a>
+        <a href="emoticon.html" class="active">이모티콘</a>
+        <a href="symbols.html">기호</a>
+        <a href="hangul.html">한글</a>
+        <a href="font-converter.html">글꼴변환</a>
+        <a href="ascii-art.html">아스키아트</a>
+        <a href="recommend.html">AI추천</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="다크모드">🌙</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main">
+    <!-- Header -->
+    <div class="page-header">
+      <h1>텍스트 이모티콘</h1>
+      <p>재미있는 텍스트 이모티콘을 클릭하여 복사하세요</p>
+    </div>
+
+    <!-- Search -->
+    <div class="search-container">
+      <input type="text" class="search-input" id="search-input" placeholder="이모티콘 검색: 행복, 슬픔, 동물..." autocomplete="off">
+      <span class="search-icon">🔍</span>
+      <span class="search-count" id="search-count"></span>
+    </div>
+
+    <!-- Category Tabs -->
+    <div class="category-tabs" id="category-tabs"></div>
+
+    <!-- Ad Slot: Top -->
+    <div class="ad-slot" id="ad-top"></div>
+
+    <!-- Main Grid -->
+    <div class="char-grid emoticon-grid" id="char-grid"></div>
+
+    <!-- Ad Slot: Bottom -->
+    <div class="ad-slot" id="ad-bottom"></div>
+  </main>
+
+  <footer class="footer">
+    <p>CharMap — 특수문자 · 이모지 검색 &amp; 복사 도구</p>
+    <p>클릭하면 자동으로 클립보드에 복사됩니다</p>
+  </footer>
+
+  <script src="js/data-loader.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    (async function() {
+      const data = await DataLoader.load('emoticons');
+      const categories = [
+        {id:'happy', label:'행복'},
+        {id:'sad', label:'슬픔'},
+        {id:'love', label:'사랑'},
+        {id:'angry', label:'화남'},
+        {id:'animals', label:'동물'},
+        {id:'tableflip', label:'테이블플립'},
+        {id:'greeting', label:'인사'},
+        {id:'shrug', label:'어깨으쓱'},
+        {id:'music', label:'음악'}
+      ];
+
+      const render = (items) => renderCharGrid('char-grid', items, {type: 'emoticon'});
+      render(data);
+
+      const search = initSearch('search-input', data, render);
+      initCategoryTabs('category-tabs', categories, (cat) => search.setCategory(cat));
+    })();
+  </script>
+</body>
+</html>

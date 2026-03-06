@@ -1,0 +1,3907 @@
+[
+  {
+    "char": "😀",
+    "name_ko": "활짝 웃는 얼굴",
+    "name_en": "Grinning Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "웃음",
+      "활짝",
+      "기쁨",
+      "행복"
+    ],
+    "keywords_en": [
+      "grin",
+      "happy",
+      "joy"
+    ]
+  },
+  {
+    "char": "😃",
+    "name_ko": "큰 눈 웃는 얼굴",
+    "name_en": "Grinning Face with Big Eyes",
+    "category": "smileys",
+    "keywords_ko": [
+      "웃음",
+      "큰눈",
+      "기쁨"
+    ],
+    "keywords_en": [
+      "grin",
+      "happy",
+      "eyes"
+    ]
+  },
+  {
+    "char": "😄",
+    "name_ko": "눈웃음 얼굴",
+    "name_en": "Grinning Face with Smiling Eyes",
+    "category": "smileys",
+    "keywords_ko": [
+      "눈웃음",
+      "기쁨",
+      "행복"
+    ],
+    "keywords_en": [
+      "grin",
+      "smile",
+      "happy"
+    ]
+  },
+  {
+    "char": "😁",
+    "name_ko": "이 보이는 웃음",
+    "name_en": "Beaming Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "이",
+      "활짝",
+      "웃음"
+    ],
+    "keywords_en": [
+      "beam",
+      "grin",
+      "teeth"
+    ]
+  },
+  {
+    "char": "😆",
+    "name_ko": "눈 감고 웃는 얼굴",
+    "name_en": "Squinting Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "눈감고",
+      "웃음",
+      "활짝"
+    ],
+    "keywords_en": [
+      "laugh",
+      "squint"
+    ]
+  },
+  {
+    "char": "😅",
+    "name_ko": "식은땀 웃는 얼굴",
+    "name_en": "Sweat Smile",
+    "category": "smileys",
+    "keywords_ko": [
+      "식은땀",
+      "웃음",
+      "민망"
+    ],
+    "keywords_en": [
+      "sweat",
+      "smile",
+      "nervous"
+    ]
+  },
+  {
+    "char": "🤣",
+    "name_ko": "바닥 구르며 웃기",
+    "name_en": "ROFL",
+    "category": "smileys",
+    "keywords_ko": [
+      "빵터짐",
+      "웃김",
+      "ㅋㅋㅋ"
+    ],
+    "keywords_en": [
+      "rofl",
+      "lol",
+      "laugh"
+    ]
+  },
+  {
+    "char": "😂",
+    "name_ko": "웃음 눈물",
+    "name_en": "Face with Tears of Joy",
+    "category": "smileys",
+    "keywords_ko": [
+      "웃음",
+      "눈물",
+      "기쁨",
+      "ㅋㅋ"
+    ],
+    "keywords_en": [
+      "tears",
+      "joy",
+      "laugh",
+      "lol"
+    ]
+  },
+  {
+    "char": "🙂",
+    "name_ko": "살짝 웃는 얼굴",
+    "name_en": "Slightly Smiling Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "살짝",
+      "미소",
+      "평온"
+    ],
+    "keywords_en": [
+      "slight",
+      "smile"
+    ]
+  },
+  {
+    "char": "🙃",
+    "name_ko": "거꾸로 웃는 얼굴",
+    "name_en": "Upside-Down Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "거꾸로",
+      "아이러니",
+      "웃음"
+    ],
+    "keywords_en": [
+      "upside",
+      "irony",
+      "silly"
+    ]
+  },
+  {
+    "char": "😉",
+    "name_ko": "윙크",
+    "name_en": "Winking Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "윙크",
+      "장난",
+      "찡긋"
+    ],
+    "keywords_en": [
+      "wink",
+      "playful"
+    ]
+  },
+  {
+    "char": "😊",
+    "name_ko": "미소 짓는 얼굴",
+    "name_en": "Smiling Face with Smiling Eyes",
+    "category": "smileys",
+    "keywords_ko": [
+      "미소",
+      "따뜻",
+      "행복",
+      "다정"
+    ],
+    "keywords_en": [
+      "smile",
+      "blush",
+      "happy",
+      "warm"
+    ]
+  },
+  {
+    "char": "😇",
+    "name_ko": "천사 얼굴",
+    "name_en": "Smiling Face with Halo",
+    "category": "smileys",
+    "keywords_ko": [
+      "천사",
+      "착한",
+      "순수"
+    ],
+    "keywords_en": [
+      "angel",
+      "halo",
+      "innocent"
+    ]
+  },
+  {
+    "char": "🥰",
+    "name_ko": "하트 둘러싼 얼굴",
+    "name_en": "Smiling Face with Hearts",
+    "category": "smileys",
+    "keywords_ko": [
+      "사랑",
+      "하트",
+      "애정",
+      "행복"
+    ],
+    "keywords_en": [
+      "love",
+      "hearts",
+      "adore"
+    ]
+  },
+  {
+    "char": "😍",
+    "name_ko": "하트 눈 얼굴",
+    "name_en": "Heart Eyes",
+    "category": "smileys",
+    "keywords_ko": [
+      "하트눈",
+      "사랑",
+      "반함"
+    ],
+    "keywords_en": [
+      "heart",
+      "eyes",
+      "love",
+      "crush"
+    ]
+  },
+  {
+    "char": "🤩",
+    "name_ko": "별 눈 얼굴",
+    "name_en": "Star-Struck",
+    "category": "smileys",
+    "keywords_ko": [
+      "별눈",
+      "감탄",
+      "멋진",
+      "대박"
+    ],
+    "keywords_en": [
+      "star",
+      "struck",
+      "amazed",
+      "wow"
+    ]
+  },
+  {
+    "char": "😘",
+    "name_ko": "날리는 뽀뽀",
+    "name_en": "Face Blowing a Kiss",
+    "category": "smileys",
+    "keywords_ko": [
+      "뽀뽀",
+      "키스",
+      "사랑"
+    ],
+    "keywords_en": [
+      "kiss",
+      "love",
+      "blow"
+    ]
+  },
+  {
+    "char": "😗",
+    "name_ko": "입술 내민 얼굴",
+    "name_en": "Kissing Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "뽀뽀",
+      "입술",
+      "쪽"
+    ],
+    "keywords_en": [
+      "kiss",
+      "pucker"
+    ]
+  },
+  {
+    "char": "☺",
+    "name_ko": "웃는 얼굴",
+    "name_en": "Smiling Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "웃음",
+      "미소",
+      "행복"
+    ],
+    "keywords_en": [
+      "smile",
+      "happy"
+    ]
+  },
+  {
+    "char": "😚",
+    "name_ko": "눈감고 뽀뽀",
+    "name_en": "Kissing Face with Closed Eyes",
+    "category": "smileys",
+    "keywords_ko": [
+      "뽀뽀",
+      "눈감고",
+      "사랑"
+    ],
+    "keywords_en": [
+      "kiss",
+      "closed eyes"
+    ]
+  },
+  {
+    "char": "😙",
+    "name_ko": "미소 뽀뽀",
+    "name_en": "Kissing Face with Smiling Eyes",
+    "category": "smileys",
+    "keywords_ko": [
+      "뽀뽀",
+      "미소"
+    ],
+    "keywords_en": [
+      "kiss",
+      "smile"
+    ]
+  },
+  {
+    "char": "🥲",
+    "name_ko": "눈물 미소",
+    "name_en": "Smiling Face with Tear",
+    "category": "smileys",
+    "keywords_ko": [
+      "눈물",
+      "미소",
+      "감동",
+      "슬픈웃음"
+    ],
+    "keywords_en": [
+      "smile",
+      "tear",
+      "grateful",
+      "bittersweet"
+    ]
+  },
+  {
+    "char": "😋",
+    "name_ko": "맛있는 얼굴",
+    "name_en": "Face Savoring Food",
+    "category": "smileys",
+    "keywords_ko": [
+      "맛있는",
+      "혀",
+      "냠냠"
+    ],
+    "keywords_en": [
+      "yummy",
+      "delicious",
+      "tongue"
+    ]
+  },
+  {
+    "char": "😛",
+    "name_ko": "혀 내민 얼굴",
+    "name_en": "Face with Tongue",
+    "category": "smileys",
+    "keywords_ko": [
+      "혀",
+      "장난",
+      "메롱"
+    ],
+    "keywords_en": [
+      "tongue",
+      "playful"
+    ]
+  },
+  {
+    "char": "😜",
+    "name_ko": "윙크 혀 얼굴",
+    "name_en": "Winking Face with Tongue",
+    "category": "smileys",
+    "keywords_ko": [
+      "윙크",
+      "혀",
+      "장난"
+    ],
+    "keywords_en": [
+      "wink",
+      "tongue",
+      "silly"
+    ]
+  },
+  {
+    "char": "🤪",
+    "name_ko": "정신없는 얼굴",
+    "name_en": "Zany Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "미친",
+      "장난",
+      "신남"
+    ],
+    "keywords_en": [
+      "zany",
+      "crazy",
+      "wild"
+    ]
+  },
+  {
+    "char": "😝",
+    "name_ko": "눈감고 혀 얼굴",
+    "name_en": "Squinting Face with Tongue",
+    "category": "smileys",
+    "keywords_ko": [
+      "혀",
+      "눈감고",
+      "장난"
+    ],
+    "keywords_en": [
+      "tongue",
+      "squint",
+      "playful"
+    ]
+  },
+  {
+    "char": "🤑",
+    "name_ko": "돈 얼굴",
+    "name_en": "Money-Mouth Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "돈",
+      "부자",
+      "탐욕"
+    ],
+    "keywords_en": [
+      "money",
+      "rich",
+      "greedy"
+    ]
+  },
+  {
+    "char": "🤗",
+    "name_ko": "허그 얼굴",
+    "name_en": "Hugging Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "허그",
+      "포옹",
+      "안아줄게"
+    ],
+    "keywords_en": [
+      "hug",
+      "embrace",
+      "warm"
+    ]
+  },
+  {
+    "char": "🤭",
+    "name_ko": "입 가린 웃음",
+    "name_en": "Face with Hand Over Mouth",
+    "category": "smileys",
+    "keywords_ko": [
+      "입가림",
+      "깔깔",
+      "비밀"
+    ],
+    "keywords_en": [
+      "giggle",
+      "oops",
+      "cover"
+    ]
+  },
+  {
+    "char": "🤫",
+    "name_ko": "쉿 얼굴",
+    "name_en": "Shushing Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "쉿",
+      "비밀",
+      "조용"
+    ],
+    "keywords_en": [
+      "shush",
+      "quiet",
+      "secret"
+    ]
+  },
+  {
+    "char": "🤔",
+    "name_ko": "생각하는 얼굴",
+    "name_en": "Thinking Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "생각",
+      "고민",
+      "음..."
+    ],
+    "keywords_en": [
+      "think",
+      "ponder",
+      "hmm"
+    ]
+  },
+  {
+    "char": "🤐",
+    "name_ko": "지퍼 입 얼굴",
+    "name_en": "Zipper-Mouth Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "지퍼",
+      "비밀",
+      "입다물기"
+    ],
+    "keywords_en": [
+      "zipper",
+      "secret",
+      "shut"
+    ]
+  },
+  {
+    "char": "😐",
+    "name_ko": "무표정",
+    "name_en": "Neutral Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "무표정",
+      "보통",
+      "평범"
+    ],
+    "keywords_en": [
+      "neutral",
+      "blank",
+      "meh"
+    ]
+  },
+  {
+    "char": "😑",
+    "name_ko": "무감정 얼굴",
+    "name_en": "Expressionless Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "무감정",
+      "지루",
+      "답답"
+    ],
+    "keywords_en": [
+      "expressionless",
+      "annoyed"
+    ]
+  },
+  {
+    "char": "😶",
+    "name_ko": "입 없는 얼굴",
+    "name_en": "Face Without Mouth",
+    "category": "smileys",
+    "keywords_ko": [
+      "무언",
+      "침묵",
+      "말없음"
+    ],
+    "keywords_en": [
+      "silent",
+      "speechless"
+    ]
+  },
+  {
+    "char": "😏",
+    "name_ko": "능글맞은 얼굴",
+    "name_en": "Smirking Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "능글",
+      "히히",
+      "의미심장"
+    ],
+    "keywords_en": [
+      "smirk",
+      "sly",
+      "suggestive"
+    ]
+  },
+  {
+    "char": "😒",
+    "name_ko": "불만 얼굴",
+    "name_en": "Unamused Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "불만",
+      "짜증",
+      "시큰둥"
+    ],
+    "keywords_en": [
+      "unamused",
+      "annoyed",
+      "meh"
+    ]
+  },
+  {
+    "char": "🙄",
+    "name_ko": "눈 굴리는 얼굴",
+    "name_en": "Face with Rolling Eyes",
+    "category": "smileys",
+    "keywords_ko": [
+      "눈굴림",
+      "한심",
+      "어이없음"
+    ],
+    "keywords_en": [
+      "eye roll",
+      "whatever",
+      "bored"
+    ]
+  },
+  {
+    "char": "😬",
+    "name_ko": "이 드러낸 얼굴",
+    "name_en": "Grimacing Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "민망",
+      "어색",
+      "으윽"
+    ],
+    "keywords_en": [
+      "grimace",
+      "awkward",
+      "cringe"
+    ]
+  },
+  {
+    "char": "😌",
+    "name_ko": "편안한 얼굴",
+    "name_en": "Relieved Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "편안",
+      "안심",
+      "평화"
+    ],
+    "keywords_en": [
+      "relieved",
+      "peaceful",
+      "calm"
+    ]
+  },
+  {
+    "char": "😔",
+    "name_ko": "풀죽은 얼굴",
+    "name_en": "Pensive Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "풀죽은",
+      "생각",
+      "우울"
+    ],
+    "keywords_en": [
+      "pensive",
+      "sad",
+      "reflective"
+    ]
+  },
+  {
+    "char": "😪",
+    "name_ko": "졸린 얼굴",
+    "name_en": "Sleepy Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "졸림",
+      "피곤",
+      "콧물"
+    ],
+    "keywords_en": [
+      "sleepy",
+      "tired"
+    ]
+  },
+  {
+    "char": "🤤",
+    "name_ko": "침 흘리는 얼굴",
+    "name_en": "Drooling Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "침",
+      "맛있겠다",
+      "탐남"
+    ],
+    "keywords_en": [
+      "drool",
+      "yummy",
+      "desire"
+    ]
+  },
+  {
+    "char": "😴",
+    "name_ko": "자는 얼굴",
+    "name_en": "Sleeping Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "자는",
+      "수면",
+      "잠"
+    ],
+    "keywords_en": [
+      "sleep",
+      "zzz",
+      "nap"
+    ]
+  },
+  {
+    "char": "😷",
+    "name_ko": "마스크 얼굴",
+    "name_en": "Face with Medical Mask",
+    "category": "smileys",
+    "keywords_ko": [
+      "마스크",
+      "아픈",
+      "감기"
+    ],
+    "keywords_en": [
+      "mask",
+      "sick",
+      "medical"
+    ]
+  },
+  {
+    "char": "🤒",
+    "name_ko": "체온계 얼굴",
+    "name_en": "Face with Thermometer",
+    "category": "smileys",
+    "keywords_ko": [
+      "열",
+      "아픈",
+      "감기"
+    ],
+    "keywords_en": [
+      "thermometer",
+      "sick",
+      "fever"
+    ]
+  },
+  {
+    "char": "🤕",
+    "name_ko": "붕대 얼굴",
+    "name_en": "Face with Head-Bandage",
+    "category": "smileys",
+    "keywords_ko": [
+      "붕대",
+      "다친",
+      "아픈"
+    ],
+    "keywords_en": [
+      "bandage",
+      "hurt",
+      "injured"
+    ]
+  },
+  {
+    "char": "🤢",
+    "name_ko": "메스꺼운 얼굴",
+    "name_en": "Nauseated Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "메스꺼움",
+      "구역질",
+      "으웩"
+    ],
+    "keywords_en": [
+      "nauseated",
+      "sick",
+      "gross"
+    ]
+  },
+  {
+    "char": "🤮",
+    "name_ko": "구토 얼굴",
+    "name_en": "Face Vomiting",
+    "category": "smileys",
+    "keywords_ko": [
+      "구토",
+      "토하는",
+      "역겨운"
+    ],
+    "keywords_en": [
+      "vomit",
+      "throw up",
+      "gross"
+    ]
+  },
+  {
+    "char": "🤧",
+    "name_ko": "재채기 얼굴",
+    "name_en": "Sneezing Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "재채기",
+      "감기",
+      "에취"
+    ],
+    "keywords_en": [
+      "sneeze",
+      "cold",
+      "tissue"
+    ]
+  },
+  {
+    "char": "🥵",
+    "name_ko": "더운 얼굴",
+    "name_en": "Hot Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "더운",
+      "땀",
+      "뜨거운"
+    ],
+    "keywords_en": [
+      "hot",
+      "sweating",
+      "overheated"
+    ]
+  },
+  {
+    "char": "🥶",
+    "name_ko": "추운 얼굴",
+    "name_en": "Cold Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "추운",
+      "얼어붙은",
+      "차가운"
+    ],
+    "keywords_en": [
+      "cold",
+      "freezing",
+      "frozen"
+    ]
+  },
+  {
+    "char": "🥴",
+    "name_ko": "취한 얼굴",
+    "name_en": "Woozy Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "취한",
+      "어지러운",
+      "비틀"
+    ],
+    "keywords_en": [
+      "woozy",
+      "drunk",
+      "dizzy"
+    ]
+  },
+  {
+    "char": "😵",
+    "name_ko": "어지러운 얼굴",
+    "name_en": "Face with Crossed-Out Eyes",
+    "category": "smileys",
+    "keywords_ko": [
+      "어지러운",
+      "기절",
+      "혼돈"
+    ],
+    "keywords_en": [
+      "dizzy",
+      "knocked out"
+    ]
+  },
+  {
+    "char": "🤯",
+    "name_ko": "머리 폭발",
+    "name_en": "Exploding Head",
+    "category": "smileys",
+    "keywords_ko": [
+      "폭발",
+      "충격",
+      "멘붕",
+      "대박"
+    ],
+    "keywords_en": [
+      "mind blown",
+      "shocked",
+      "exploding"
+    ]
+  },
+  {
+    "char": "🤠",
+    "name_ko": "카우보이",
+    "name_en": "Cowboy Hat Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "카우보이",
+      "모자",
+      "서부"
+    ],
+    "keywords_en": [
+      "cowboy",
+      "hat",
+      "western"
+    ]
+  },
+  {
+    "char": "🥳",
+    "name_ko": "파티 얼굴",
+    "name_en": "Partying Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "파티",
+      "축하",
+      "신남"
+    ],
+    "keywords_en": [
+      "party",
+      "celebration",
+      "hooray"
+    ]
+  },
+  {
+    "char": "😎",
+    "name_ko": "선글라스 얼굴",
+    "name_en": "Smiling Face with Sunglasses",
+    "category": "smileys",
+    "keywords_ko": [
+      "선글라스",
+      "쿨",
+      "멋진"
+    ],
+    "keywords_en": [
+      "sunglasses",
+      "cool",
+      "awesome"
+    ]
+  },
+  {
+    "char": "🤓",
+    "name_ko": "안경 얼굴",
+    "name_en": "Nerd Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "안경",
+      "너드",
+      "공부"
+    ],
+    "keywords_en": [
+      "nerd",
+      "glasses",
+      "smart"
+    ]
+  },
+  {
+    "char": "🧐",
+    "name_ko": "단안경 얼굴",
+    "name_en": "Face with Monocle",
+    "category": "smileys",
+    "keywords_ko": [
+      "단안경",
+      "조사",
+      "꼼꼼"
+    ],
+    "keywords_en": [
+      "monocle",
+      "inspect",
+      "curious"
+    ]
+  },
+  {
+    "char": "😕",
+    "name_ko": "혼란 얼굴",
+    "name_en": "Confused Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "혼란",
+      "당황",
+      "어리둥절"
+    ],
+    "keywords_en": [
+      "confused",
+      "puzzled"
+    ]
+  },
+  {
+    "char": "😟",
+    "name_ko": "걱정 얼굴",
+    "name_en": "Worried Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "걱정",
+      "근심",
+      "불안"
+    ],
+    "keywords_en": [
+      "worried",
+      "anxious",
+      "concerned"
+    ]
+  },
+  {
+    "char": "🙁",
+    "name_ko": "약간 슬픈 얼굴",
+    "name_en": "Slightly Frowning Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "슬픔",
+      "실망",
+      "살짝"
+    ],
+    "keywords_en": [
+      "frown",
+      "sad",
+      "disappointed"
+    ]
+  },
+  {
+    "char": "😮",
+    "name_ko": "입 벌린 얼굴",
+    "name_en": "Face with Open Mouth",
+    "category": "smileys",
+    "keywords_ko": [
+      "놀란",
+      "입벌림",
+      "오"
+    ],
+    "keywords_en": [
+      "surprised",
+      "open mouth",
+      "oh"
+    ]
+  },
+  {
+    "char": "😲",
+    "name_ko": "깜짝 놀란 얼굴",
+    "name_en": "Astonished Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "깜짝",
+      "놀란",
+      "충격"
+    ],
+    "keywords_en": [
+      "astonished",
+      "shocked",
+      "wow"
+    ]
+  },
+  {
+    "char": "😳",
+    "name_ko": "부끄러운 얼굴",
+    "name_en": "Flushed Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "부끄러운",
+      "당황",
+      "빨개진"
+    ],
+    "keywords_en": [
+      "flushed",
+      "embarrassed",
+      "shy"
+    ]
+  },
+  {
+    "char": "🥺",
+    "name_ko": "애원하는 얼굴",
+    "name_en": "Pleading Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "애원",
+      "부탁",
+      "불쌍",
+      "귀여운"
+    ],
+    "keywords_en": [
+      "pleading",
+      "puppy eyes",
+      "cute"
+    ]
+  },
+  {
+    "char": "😨",
+    "name_ko": "무서운 얼굴",
+    "name_en": "Fearful Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "무서운",
+      "공포",
+      "두려움"
+    ],
+    "keywords_en": [
+      "fearful",
+      "scared",
+      "afraid"
+    ]
+  },
+  {
+    "char": "😰",
+    "name_ko": "식은땀 얼굴",
+    "name_en": "Anxious Face with Sweat",
+    "category": "smileys",
+    "keywords_ko": [
+      "식은땀",
+      "불안",
+      "초조"
+    ],
+    "keywords_en": [
+      "anxious",
+      "sweat",
+      "nervous"
+    ]
+  },
+  {
+    "char": "😢",
+    "name_ko": "우는 얼굴",
+    "name_en": "Crying Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "울음",
+      "눈물",
+      "슬픔"
+    ],
+    "keywords_en": [
+      "cry",
+      "tear",
+      "sad"
+    ]
+  },
+  {
+    "char": "😭",
+    "name_ko": "대성통곡",
+    "name_en": "Loudly Crying Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "대성통곡",
+      "울음",
+      "슬픔",
+      "눈물"
+    ],
+    "keywords_en": [
+      "crying",
+      "wail",
+      "sob",
+      "tears"
+    ]
+  },
+  {
+    "char": "😱",
+    "name_ko": "비명 얼굴",
+    "name_en": "Face Screaming in Fear",
+    "category": "smileys",
+    "keywords_ko": [
+      "비명",
+      "공포",
+      "무서움"
+    ],
+    "keywords_en": [
+      "scream",
+      "fear",
+      "horror"
+    ]
+  },
+  {
+    "char": "😤",
+    "name_ko": "콧김 얼굴",
+    "name_en": "Face with Steam from Nose",
+    "category": "smileys",
+    "keywords_ko": [
+      "콧김",
+      "화남",
+      "힘",
+      "의지"
+    ],
+    "keywords_en": [
+      "triumph",
+      "steam",
+      "determined"
+    ]
+  },
+  {
+    "char": "😡",
+    "name_ko": "화난 얼굴",
+    "name_en": "Pouting Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "화남",
+      "분노",
+      "빨간"
+    ],
+    "keywords_en": [
+      "angry",
+      "mad",
+      "rage"
+    ]
+  },
+  {
+    "char": "😠",
+    "name_ko": "화난 얼굴",
+    "name_en": "Angry Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "화남",
+      "짜증",
+      "분노"
+    ],
+    "keywords_en": [
+      "angry",
+      "mad",
+      "annoyed"
+    ]
+  },
+  {
+    "char": "🤬",
+    "name_ko": "욕하는 얼굴",
+    "name_en": "Face with Symbols on Mouth",
+    "category": "smileys",
+    "keywords_ko": [
+      "욕",
+      "욕설",
+      "화남"
+    ],
+    "keywords_en": [
+      "swear",
+      "curse",
+      "angry"
+    ]
+  },
+  {
+    "char": "😈",
+    "name_ko": "웃는 악마",
+    "name_en": "Smiling Face with Horns",
+    "category": "smileys",
+    "keywords_ko": [
+      "악마",
+      "장난",
+      "나쁜"
+    ],
+    "keywords_en": [
+      "devil",
+      "evil",
+      "naughty"
+    ]
+  },
+  {
+    "char": "👿",
+    "name_ko": "화난 악마",
+    "name_en": "Angry Face with Horns",
+    "category": "smileys",
+    "keywords_ko": [
+      "악마",
+      "화남",
+      "나쁜"
+    ],
+    "keywords_en": [
+      "devil",
+      "angry",
+      "imp"
+    ]
+  },
+  {
+    "char": "💀",
+    "name_ko": "해골",
+    "name_en": "Skull",
+    "category": "smileys",
+    "keywords_ko": [
+      "해골",
+      "죽음",
+      "웃김"
+    ],
+    "keywords_en": [
+      "skull",
+      "dead",
+      "death"
+    ]
+  },
+  {
+    "char": "💩",
+    "name_ko": "똥",
+    "name_en": "Pile of Poo",
+    "category": "smileys",
+    "keywords_ko": [
+      "똥",
+      "웃긴",
+      "장난"
+    ],
+    "keywords_en": [
+      "poo",
+      "poop",
+      "funny"
+    ]
+  },
+  {
+    "char": "🤡",
+    "name_ko": "광대",
+    "name_en": "Clown Face",
+    "category": "smileys",
+    "keywords_ko": [
+      "광대",
+      "서커스",
+      "장난"
+    ],
+    "keywords_en": [
+      "clown",
+      "circus",
+      "silly"
+    ]
+  },
+  {
+    "char": "👻",
+    "name_ko": "유령",
+    "name_en": "Ghost",
+    "category": "smileys",
+    "keywords_ko": [
+      "유령",
+      "귀신",
+      "할로윈"
+    ],
+    "keywords_en": [
+      "ghost",
+      "halloween",
+      "boo"
+    ]
+  },
+  {
+    "char": "👽",
+    "name_ko": "외계인",
+    "name_en": "Alien",
+    "category": "smileys",
+    "keywords_ko": [
+      "외계인",
+      "UFO",
+      "우주"
+    ],
+    "keywords_en": [
+      "alien",
+      "ufo",
+      "space"
+    ]
+  },
+  {
+    "char": "🤖",
+    "name_ko": "로봇",
+    "name_en": "Robot",
+    "category": "smileys",
+    "keywords_ko": [
+      "로봇",
+      "기계",
+      "AI"
+    ],
+    "keywords_en": [
+      "robot",
+      "bot",
+      "machine"
+    ]
+  },
+  {
+    "char": "👋",
+    "name_ko": "손 흔들기",
+    "name_en": "Waving Hand",
+    "category": "gestures",
+    "keywords_ko": [
+      "인사",
+      "안녕",
+      "반가움"
+    ],
+    "keywords_en": [
+      "wave",
+      "hello",
+      "bye"
+    ]
+  },
+  {
+    "char": "🤚",
+    "name_ko": "손바닥 뒷면",
+    "name_en": "Raised Back of Hand",
+    "category": "gestures",
+    "keywords_ko": [
+      "손",
+      "뒷면",
+      "멈춤"
+    ],
+    "keywords_en": [
+      "hand",
+      "back",
+      "stop"
+    ]
+  },
+  {
+    "char": "🖐",
+    "name_ko": "손가락 펼친 손",
+    "name_en": "Hand with Fingers Splayed",
+    "category": "gestures",
+    "keywords_ko": [
+      "손",
+      "펼친",
+      "하이파이브"
+    ],
+    "keywords_en": [
+      "hand",
+      "splayed",
+      "five"
+    ]
+  },
+  {
+    "char": "✋",
+    "name_ko": "펼친 손",
+    "name_en": "Raised Hand",
+    "category": "gestures",
+    "keywords_ko": [
+      "손",
+      "멈춤",
+      "하이파이브"
+    ],
+    "keywords_en": [
+      "hand",
+      "stop",
+      "high five"
+    ]
+  },
+  {
+    "char": "👌",
+    "name_ko": "오케이",
+    "name_en": "OK Hand",
+    "category": "gestures",
+    "keywords_ko": [
+      "오케이",
+      "좋아",
+      "완벽"
+    ],
+    "keywords_en": [
+      "ok",
+      "good",
+      "perfect"
+    ]
+  },
+  {
+    "char": "✌",
+    "name_ko": "브이",
+    "name_en": "Victory Hand",
+    "category": "gestures",
+    "keywords_ko": [
+      "브이",
+      "승리",
+      "평화"
+    ],
+    "keywords_en": [
+      "peace",
+      "victory",
+      "v"
+    ]
+  },
+  {
+    "char": "🤞",
+    "name_ko": "행운 빌기",
+    "name_en": "Crossed Fingers",
+    "category": "gestures",
+    "keywords_ko": [
+      "행운",
+      "빌기",
+      "기도"
+    ],
+    "keywords_en": [
+      "luck",
+      "crossed",
+      "hope"
+    ]
+  },
+  {
+    "char": "🤟",
+    "name_ko": "사랑해 손",
+    "name_en": "Love-You Gesture",
+    "category": "gestures",
+    "keywords_ko": [
+      "사랑해",
+      "수화",
+      "ILY"
+    ],
+    "keywords_en": [
+      "love",
+      "sign language",
+      "ILY"
+    ]
+  },
+  {
+    "char": "🤘",
+    "name_ko": "뿔 손",
+    "name_en": "Sign of the Horns",
+    "category": "gestures",
+    "keywords_ko": [
+      "락",
+      "뿔",
+      "록"
+    ],
+    "keywords_en": [
+      "rock",
+      "horns",
+      "metal"
+    ]
+  },
+  {
+    "char": "🤙",
+    "name_ko": "전화 손",
+    "name_en": "Call Me Hand",
+    "category": "gestures",
+    "keywords_ko": [
+      "전화",
+      "샤카",
+      "연락"
+    ],
+    "keywords_en": [
+      "call",
+      "shaka",
+      "hang loose"
+    ]
+  },
+  {
+    "char": "👈",
+    "name_ko": "왼쪽 가리키기",
+    "name_en": "Backhand Index Pointing Left",
+    "category": "gestures",
+    "keywords_ko": [
+      "왼쪽",
+      "가리키기",
+      "방향"
+    ],
+    "keywords_en": [
+      "left",
+      "point",
+      "direction"
+    ]
+  },
+  {
+    "char": "👉",
+    "name_ko": "오른쪽 가리키기",
+    "name_en": "Backhand Index Pointing Right",
+    "category": "gestures",
+    "keywords_ko": [
+      "오른쪽",
+      "가리키기",
+      "방향"
+    ],
+    "keywords_en": [
+      "right",
+      "point",
+      "direction"
+    ]
+  },
+  {
+    "char": "👆",
+    "name_ko": "위 가리키기",
+    "name_en": "Backhand Index Pointing Up",
+    "category": "gestures",
+    "keywords_ko": [
+      "위",
+      "가리키기",
+      "위로"
+    ],
+    "keywords_en": [
+      "up",
+      "point",
+      "above"
+    ]
+  },
+  {
+    "char": "👇",
+    "name_ko": "아래 가리키기",
+    "name_en": "Backhand Index Pointing Down",
+    "category": "gestures",
+    "keywords_ko": [
+      "아래",
+      "가리키기",
+      "아래로"
+    ],
+    "keywords_en": [
+      "down",
+      "point",
+      "below"
+    ]
+  },
+  {
+    "char": "☝",
+    "name_ko": "검지 가리키기",
+    "name_en": "Index Pointing Up",
+    "category": "gestures",
+    "keywords_ko": [
+      "검지",
+      "위",
+      "하나"
+    ],
+    "keywords_en": [
+      "point",
+      "up",
+      "one"
+    ]
+  },
+  {
+    "char": "👍",
+    "name_ko": "엄지 척",
+    "name_en": "Thumbs Up",
+    "category": "gestures",
+    "keywords_ko": [
+      "좋아요",
+      "엄지",
+      "승인",
+      "추천"
+    ],
+    "keywords_en": [
+      "thumbs up",
+      "like",
+      "good",
+      "approve"
+    ]
+  },
+  {
+    "char": "👎",
+    "name_ko": "엄지 아래",
+    "name_en": "Thumbs Down",
+    "category": "gestures",
+    "keywords_ko": [
+      "싫어요",
+      "엄지",
+      "비추"
+    ],
+    "keywords_en": [
+      "thumbs down",
+      "dislike",
+      "bad"
+    ]
+  },
+  {
+    "char": "✊",
+    "name_ko": "주먹",
+    "name_en": "Raised Fist",
+    "category": "gestures",
+    "keywords_ko": [
+      "주먹",
+      "파이팅",
+      "힘"
+    ],
+    "keywords_en": [
+      "fist",
+      "power",
+      "solidarity"
+    ]
+  },
+  {
+    "char": "👊",
+    "name_ko": "주먹 펀치",
+    "name_en": "Oncoming Fist",
+    "category": "gestures",
+    "keywords_ko": [
+      "주먹",
+      "펀치",
+      "인사"
+    ],
+    "keywords_en": [
+      "fist",
+      "punch",
+      "bump"
+    ]
+  },
+  {
+    "char": "👏",
+    "name_ko": "박수",
+    "name_en": "Clapping Hands",
+    "category": "gestures",
+    "keywords_ko": [
+      "박수",
+      "칭찬",
+      "브라보"
+    ],
+    "keywords_en": [
+      "clap",
+      "applause",
+      "bravo"
+    ]
+  },
+  {
+    "char": "🙌",
+    "name_ko": "만세",
+    "name_en": "Raising Hands",
+    "category": "gestures",
+    "keywords_ko": [
+      "만세",
+      "축하",
+      "환호"
+    ],
+    "keywords_en": [
+      "hooray",
+      "celebration",
+      "yay"
+    ]
+  },
+  {
+    "char": "🤝",
+    "name_ko": "악수",
+    "name_en": "Handshake",
+    "category": "gestures",
+    "keywords_ko": [
+      "악수",
+      "합의",
+      "인사"
+    ],
+    "keywords_en": [
+      "handshake",
+      "deal",
+      "agreement"
+    ]
+  },
+  {
+    "char": "🙏",
+    "name_ko": "기도/감사",
+    "name_en": "Folded Hands",
+    "category": "gestures",
+    "keywords_ko": [
+      "기도",
+      "감사",
+      "부탁",
+      "제발"
+    ],
+    "keywords_en": [
+      "pray",
+      "thanks",
+      "please",
+      "namaste"
+    ]
+  },
+  {
+    "char": "💪",
+    "name_ko": "힘 근육",
+    "name_en": "Flexed Biceps",
+    "category": "gestures",
+    "keywords_ko": [
+      "힘",
+      "근육",
+      "강한",
+      "파이팅"
+    ],
+    "keywords_en": [
+      "strong",
+      "muscle",
+      "power",
+      "flex"
+    ]
+  },
+  {
+    "char": "👀",
+    "name_ko": "눈",
+    "name_en": "Eyes",
+    "category": "gestures",
+    "keywords_ko": [
+      "눈",
+      "보기",
+      "관심"
+    ],
+    "keywords_en": [
+      "eyes",
+      "look",
+      "watch"
+    ]
+  },
+  {
+    "char": "👅",
+    "name_ko": "혀",
+    "name_en": "Tongue",
+    "category": "gestures",
+    "keywords_ko": [
+      "혀",
+      "메롱",
+      "맛"
+    ],
+    "keywords_en": [
+      "tongue",
+      "taste",
+      "lick"
+    ]
+  },
+  {
+    "char": "👄",
+    "name_ko": "입",
+    "name_en": "Mouth",
+    "category": "gestures",
+    "keywords_ko": [
+      "입",
+      "입술",
+      "키스"
+    ],
+    "keywords_en": [
+      "mouth",
+      "lips",
+      "kiss"
+    ]
+  },
+  {
+    "char": "👶",
+    "name_ko": "아기",
+    "name_en": "Baby",
+    "category": "people",
+    "keywords_ko": [
+      "아기",
+      "갓난",
+      "유아"
+    ],
+    "keywords_en": [
+      "baby",
+      "infant"
+    ]
+  },
+  {
+    "char": "👦",
+    "name_ko": "남자 아이",
+    "name_en": "Boy",
+    "category": "people",
+    "keywords_ko": [
+      "남자",
+      "아이",
+      "소년"
+    ],
+    "keywords_en": [
+      "boy",
+      "child",
+      "kid"
+    ]
+  },
+  {
+    "char": "👧",
+    "name_ko": "여자 아이",
+    "name_en": "Girl",
+    "category": "people",
+    "keywords_ko": [
+      "여자",
+      "아이",
+      "소녀"
+    ],
+    "keywords_en": [
+      "girl",
+      "child",
+      "kid"
+    ]
+  },
+  {
+    "char": "👨",
+    "name_ko": "남자",
+    "name_en": "Man",
+    "category": "people",
+    "keywords_ko": [
+      "남자",
+      "남성",
+      "사람"
+    ],
+    "keywords_en": [
+      "man",
+      "male",
+      "adult"
+    ]
+  },
+  {
+    "char": "👩",
+    "name_ko": "여자",
+    "name_en": "Woman",
+    "category": "people",
+    "keywords_ko": [
+      "여자",
+      "여성",
+      "사람"
+    ],
+    "keywords_en": [
+      "woman",
+      "female",
+      "adult"
+    ]
+  },
+  {
+    "char": "👴",
+    "name_ko": "할아버지",
+    "name_en": "Old Man",
+    "category": "people",
+    "keywords_ko": [
+      "할아버지",
+      "노인",
+      "어르신"
+    ],
+    "keywords_en": [
+      "old man",
+      "elderly",
+      "grandpa"
+    ]
+  },
+  {
+    "char": "👵",
+    "name_ko": "할머니",
+    "name_en": "Old Woman",
+    "category": "people",
+    "keywords_ko": [
+      "할머니",
+      "노인",
+      "어르신"
+    ],
+    "keywords_en": [
+      "old woman",
+      "elderly",
+      "grandma"
+    ]
+  },
+  {
+    "char": "👮",
+    "name_ko": "경찰",
+    "name_en": "Police Officer",
+    "category": "people",
+    "keywords_ko": [
+      "경찰",
+      "공무원",
+      "법"
+    ],
+    "keywords_en": [
+      "police",
+      "officer",
+      "cop"
+    ]
+  },
+  {
+    "char": "👷",
+    "name_ko": "건설 노동자",
+    "name_en": "Construction Worker",
+    "category": "people",
+    "keywords_ko": [
+      "건설",
+      "노동자",
+      "공사"
+    ],
+    "keywords_en": [
+      "construction",
+      "worker",
+      "builder"
+    ]
+  },
+  {
+    "char": "🤴",
+    "name_ko": "왕자",
+    "name_en": "Prince",
+    "category": "people",
+    "keywords_ko": [
+      "왕자",
+      "왕족",
+      "로열"
+    ],
+    "keywords_en": [
+      "prince",
+      "royal",
+      "king"
+    ]
+  },
+  {
+    "char": "👸",
+    "name_ko": "공주",
+    "name_en": "Princess",
+    "category": "people",
+    "keywords_ko": [
+      "공주",
+      "왕족",
+      "로열"
+    ],
+    "keywords_en": [
+      "princess",
+      "royal",
+      "queen"
+    ]
+  },
+  {
+    "char": "👼",
+    "name_ko": "아기 천사",
+    "name_en": "Baby Angel",
+    "category": "people",
+    "keywords_ko": [
+      "천사",
+      "아기",
+      "큐피드"
+    ],
+    "keywords_en": [
+      "angel",
+      "baby",
+      "cupid"
+    ]
+  },
+  {
+    "char": "🎅",
+    "name_ko": "산타클로스",
+    "name_en": "Santa Claus",
+    "category": "people",
+    "keywords_ko": [
+      "산타",
+      "크리스마스",
+      "선물"
+    ],
+    "keywords_en": [
+      "santa",
+      "christmas",
+      "gift"
+    ]
+  },
+  {
+    "char": "💃",
+    "name_ko": "춤추는 여자",
+    "name_en": "Woman Dancing",
+    "category": "people",
+    "keywords_ko": [
+      "춤",
+      "댄스",
+      "신남"
+    ],
+    "keywords_en": [
+      "dance",
+      "dancing",
+      "woman"
+    ]
+  },
+  {
+    "char": "🕺",
+    "name_ko": "춤추는 남자",
+    "name_en": "Man Dancing",
+    "category": "people",
+    "keywords_ko": [
+      "춤",
+      "댄스",
+      "신남"
+    ],
+    "keywords_en": [
+      "dance",
+      "dancing",
+      "man"
+    ]
+  },
+  {
+    "char": "🐶",
+    "name_ko": "강아지 얼굴",
+    "name_en": "Dog Face",
+    "category": "animals",
+    "keywords_ko": [
+      "강아지",
+      "개",
+      "반려견",
+      "멍멍"
+    ],
+    "keywords_en": [
+      "dog",
+      "puppy",
+      "pet"
+    ]
+  },
+  {
+    "char": "🐱",
+    "name_ko": "고양이 얼굴",
+    "name_en": "Cat Face",
+    "category": "animals",
+    "keywords_ko": [
+      "고양이",
+      "냥이",
+      "반려묘"
+    ],
+    "keywords_en": [
+      "cat",
+      "kitty",
+      "pet"
+    ]
+  },
+  {
+    "char": "🐭",
+    "name_ko": "쥐 얼굴",
+    "name_en": "Mouse Face",
+    "category": "animals",
+    "keywords_ko": [
+      "쥐",
+      "생쥐",
+      "찍찍"
+    ],
+    "keywords_en": [
+      "mouse",
+      "rat"
+    ]
+  },
+  {
+    "char": "🐹",
+    "name_ko": "햄스터",
+    "name_en": "Hamster",
+    "category": "animals",
+    "keywords_ko": [
+      "햄스터",
+      "다람쥐",
+      "귀여운"
+    ],
+    "keywords_en": [
+      "hamster",
+      "pet",
+      "cute"
+    ]
+  },
+  {
+    "char": "🐰",
+    "name_ko": "토끼 얼굴",
+    "name_en": "Rabbit Face",
+    "category": "animals",
+    "keywords_ko": [
+      "토끼",
+      "깡총",
+      "귀여운"
+    ],
+    "keywords_en": [
+      "rabbit",
+      "bunny",
+      "cute"
+    ]
+  },
+  {
+    "char": "🦊",
+    "name_ko": "여우",
+    "name_en": "Fox",
+    "category": "animals",
+    "keywords_ko": [
+      "여우",
+      "영리한",
+      "숲"
+    ],
+    "keywords_en": [
+      "fox",
+      "clever",
+      "forest"
+    ]
+  },
+  {
+    "char": "🐻",
+    "name_ko": "곰 얼굴",
+    "name_en": "Bear",
+    "category": "animals",
+    "keywords_ko": [
+      "곰",
+      "테디",
+      "뽀뽀"
+    ],
+    "keywords_en": [
+      "bear",
+      "teddy"
+    ]
+  },
+  {
+    "char": "🐼",
+    "name_ko": "판다",
+    "name_en": "Panda",
+    "category": "animals",
+    "keywords_ko": [
+      "판다",
+      "대나무",
+      "중국"
+    ],
+    "keywords_en": [
+      "panda",
+      "bamboo",
+      "china"
+    ]
+  },
+  {
+    "char": "🐨",
+    "name_ko": "코알라",
+    "name_en": "Koala",
+    "category": "animals",
+    "keywords_ko": [
+      "코알라",
+      "호주",
+      "귀여운"
+    ],
+    "keywords_en": [
+      "koala",
+      "australia",
+      "cute"
+    ]
+  },
+  {
+    "char": "🐯",
+    "name_ko": "호랑이 얼굴",
+    "name_en": "Tiger Face",
+    "category": "animals",
+    "keywords_ko": [
+      "호랑이",
+      "범",
+      "힘"
+    ],
+    "keywords_en": [
+      "tiger",
+      "fierce",
+      "powerful"
+    ]
+  },
+  {
+    "char": "🦁",
+    "name_ko": "사자",
+    "name_en": "Lion",
+    "category": "animals",
+    "keywords_ko": [
+      "사자",
+      "왕",
+      "용맹"
+    ],
+    "keywords_en": [
+      "lion",
+      "king",
+      "brave"
+    ]
+  },
+  {
+    "char": "🐮",
+    "name_ko": "소 얼굴",
+    "name_en": "Cow Face",
+    "category": "animals",
+    "keywords_ko": [
+      "소",
+      "젖소",
+      "음메"
+    ],
+    "keywords_en": [
+      "cow",
+      "moo",
+      "cattle"
+    ]
+  },
+  {
+    "char": "🐷",
+    "name_ko": "돼지 얼굴",
+    "name_en": "Pig Face",
+    "category": "animals",
+    "keywords_ko": [
+      "돼지",
+      "꿀꿀",
+      "귀여운"
+    ],
+    "keywords_en": [
+      "pig",
+      "oink",
+      "cute"
+    ]
+  },
+  {
+    "char": "🐸",
+    "name_ko": "개구리",
+    "name_en": "Frog",
+    "category": "animals",
+    "keywords_ko": [
+      "개구리",
+      "두꺼비",
+      "개굴"
+    ],
+    "keywords_en": [
+      "frog",
+      "toad"
+    ]
+  },
+  {
+    "char": "🐵",
+    "name_ko": "원숭이 얼굴",
+    "name_en": "Monkey Face",
+    "category": "animals",
+    "keywords_ko": [
+      "원숭이",
+      "잔나비"
+    ],
+    "keywords_en": [
+      "monkey",
+      "primate"
+    ]
+  },
+  {
+    "char": "🙈",
+    "name_ko": "눈 가린 원숭이",
+    "name_en": "See-No-Evil Monkey",
+    "category": "animals",
+    "keywords_ko": [
+      "눈가림",
+      "안봐",
+      "부끄"
+    ],
+    "keywords_en": [
+      "see no evil",
+      "shy",
+      "hide"
+    ]
+  },
+  {
+    "char": "🙉",
+    "name_ko": "귀 막은 원숭이",
+    "name_en": "Hear-No-Evil Monkey",
+    "category": "animals",
+    "keywords_ko": [
+      "귀막음",
+      "안들어",
+      "듣기싫어"
+    ],
+    "keywords_en": [
+      "hear no evil",
+      "ignore"
+    ]
+  },
+  {
+    "char": "🙊",
+    "name_ko": "입 막은 원숭이",
+    "name_en": "Speak-No-Evil Monkey",
+    "category": "animals",
+    "keywords_ko": [
+      "입막음",
+      "비밀",
+      "쉿"
+    ],
+    "keywords_en": [
+      "speak no evil",
+      "secret",
+      "oops"
+    ]
+  },
+  {
+    "char": "🐔",
+    "name_ko": "닭",
+    "name_en": "Chicken",
+    "category": "animals",
+    "keywords_ko": [
+      "닭",
+      "치킨",
+      "꼬끼오"
+    ],
+    "keywords_en": [
+      "chicken",
+      "rooster"
+    ]
+  },
+  {
+    "char": "🐧",
+    "name_ko": "펭귄",
+    "name_en": "Penguin",
+    "category": "animals",
+    "keywords_ko": [
+      "펭귄",
+      "남극",
+      "귀여운"
+    ],
+    "keywords_en": [
+      "penguin",
+      "antarctica",
+      "cute"
+    ]
+  },
+  {
+    "char": "🦋",
+    "name_ko": "나비",
+    "name_en": "Butterfly",
+    "category": "animals",
+    "keywords_ko": [
+      "나비",
+      "아름다운",
+      "봄"
+    ],
+    "keywords_en": [
+      "butterfly",
+      "beautiful",
+      "spring"
+    ]
+  },
+  {
+    "char": "🐢",
+    "name_ko": "거북이",
+    "name_en": "Turtle",
+    "category": "animals",
+    "keywords_ko": [
+      "거북이",
+      "느린",
+      "장수"
+    ],
+    "keywords_en": [
+      "turtle",
+      "slow",
+      "longevity"
+    ]
+  },
+  {
+    "char": "🐍",
+    "name_ko": "뱀",
+    "name_en": "Snake",
+    "category": "animals",
+    "keywords_ko": [
+      "뱀",
+      "뱀띠",
+      "12지"
+    ],
+    "keywords_en": [
+      "snake",
+      "serpent"
+    ]
+  },
+  {
+    "char": "🐙",
+    "name_ko": "문어",
+    "name_en": "Octopus",
+    "category": "animals",
+    "keywords_ko": [
+      "문어",
+      "바다",
+      "다리"
+    ],
+    "keywords_en": [
+      "octopus",
+      "sea",
+      "tentacle"
+    ]
+  },
+  {
+    "char": "🐬",
+    "name_ko": "돌고래",
+    "name_en": "Dolphin",
+    "category": "animals",
+    "keywords_ko": [
+      "돌고래",
+      "바다",
+      "영리"
+    ],
+    "keywords_en": [
+      "dolphin",
+      "ocean",
+      "smart"
+    ]
+  },
+  {
+    "char": "🐳",
+    "name_ko": "물 뿜는 고래",
+    "name_en": "Spouting Whale",
+    "category": "animals",
+    "keywords_ko": [
+      "고래",
+      "바다",
+      "거대"
+    ],
+    "keywords_en": [
+      "whale",
+      "ocean",
+      "big"
+    ]
+  },
+  {
+    "char": "🦈",
+    "name_ko": "상어",
+    "name_en": "Shark",
+    "category": "animals",
+    "keywords_ko": [
+      "상어",
+      "바다",
+      "무서운"
+    ],
+    "keywords_en": [
+      "shark",
+      "ocean",
+      "scary"
+    ]
+  },
+  {
+    "char": "🐘",
+    "name_ko": "코끼리",
+    "name_en": "Elephant",
+    "category": "animals",
+    "keywords_ko": [
+      "코끼리",
+      "큰",
+      "기억력"
+    ],
+    "keywords_en": [
+      "elephant",
+      "big",
+      "memory"
+    ]
+  },
+  {
+    "char": "🦒",
+    "name_ko": "기린",
+    "name_en": "Giraffe",
+    "category": "animals",
+    "keywords_ko": [
+      "기린",
+      "긴목",
+      "아프리카"
+    ],
+    "keywords_en": [
+      "giraffe",
+      "tall",
+      "africa"
+    ]
+  },
+  {
+    "char": "🐾",
+    "name_ko": "발자국",
+    "name_en": "Paw Prints",
+    "category": "animals",
+    "keywords_ko": [
+      "발자국",
+      "동물",
+      "반려"
+    ],
+    "keywords_en": [
+      "paw",
+      "prints",
+      "pet"
+    ]
+  },
+  {
+    "char": "🐉",
+    "name_ko": "용",
+    "name_en": "Dragon",
+    "category": "animals",
+    "keywords_ko": [
+      "용",
+      "드래곤",
+      "신화"
+    ],
+    "keywords_en": [
+      "dragon",
+      "mythical",
+      "power"
+    ]
+  },
+  {
+    "char": "🍎",
+    "name_ko": "빨간 사과",
+    "name_en": "Red Apple",
+    "category": "food",
+    "keywords_ko": [
+      "사과",
+      "빨간",
+      "과일"
+    ],
+    "keywords_en": [
+      "apple",
+      "red",
+      "fruit"
+    ]
+  },
+  {
+    "char": "🍊",
+    "name_ko": "귤",
+    "name_en": "Tangerine",
+    "category": "food",
+    "keywords_ko": [
+      "귤",
+      "오렌지",
+      "감귤"
+    ],
+    "keywords_en": [
+      "orange",
+      "tangerine",
+      "citrus"
+    ]
+  },
+  {
+    "char": "🍋",
+    "name_ko": "레몬",
+    "name_en": "Lemon",
+    "category": "food",
+    "keywords_ko": [
+      "레몬",
+      "새콤",
+      "노란"
+    ],
+    "keywords_en": [
+      "lemon",
+      "sour",
+      "yellow"
+    ]
+  },
+  {
+    "char": "🍌",
+    "name_ko": "바나나",
+    "name_en": "Banana",
+    "category": "food",
+    "keywords_ko": [
+      "바나나",
+      "과일",
+      "노란"
+    ],
+    "keywords_en": [
+      "banana",
+      "fruit",
+      "yellow"
+    ]
+  },
+  {
+    "char": "🍉",
+    "name_ko": "수박",
+    "name_en": "Watermelon",
+    "category": "food",
+    "keywords_ko": [
+      "수박",
+      "여름",
+      "시원"
+    ],
+    "keywords_en": [
+      "watermelon",
+      "summer",
+      "refreshing"
+    ]
+  },
+  {
+    "char": "🍇",
+    "name_ko": "포도",
+    "name_en": "Grapes",
+    "category": "food",
+    "keywords_ko": [
+      "포도",
+      "과일",
+      "와인"
+    ],
+    "keywords_en": [
+      "grapes",
+      "fruit",
+      "wine"
+    ]
+  },
+  {
+    "char": "🍓",
+    "name_ko": "딸기",
+    "name_en": "Strawberry",
+    "category": "food",
+    "keywords_ko": [
+      "딸기",
+      "과일",
+      "달콤"
+    ],
+    "keywords_en": [
+      "strawberry",
+      "fruit",
+      "sweet"
+    ]
+  },
+  {
+    "char": "🍕",
+    "name_ko": "피자",
+    "name_en": "Pizza",
+    "category": "food",
+    "keywords_ko": [
+      "피자",
+      "치즈",
+      "이탈리안"
+    ],
+    "keywords_en": [
+      "pizza",
+      "cheese",
+      "italian"
+    ]
+  },
+  {
+    "char": "🍔",
+    "name_ko": "햄버거",
+    "name_en": "Hamburger",
+    "category": "food",
+    "keywords_ko": [
+      "햄버거",
+      "버거",
+      "패스트푸드"
+    ],
+    "keywords_en": [
+      "hamburger",
+      "burger",
+      "fast food"
+    ]
+  },
+  {
+    "char": "🍟",
+    "name_ko": "감자튀김",
+    "name_en": "French Fries",
+    "category": "food",
+    "keywords_ko": [
+      "감자튀김",
+      "감튀",
+      "패스트푸드"
+    ],
+    "keywords_en": [
+      "fries",
+      "french fries",
+      "fast food"
+    ]
+  },
+  {
+    "char": "🍣",
+    "name_ko": "초밥",
+    "name_en": "Sushi",
+    "category": "food",
+    "keywords_ko": [
+      "초밥",
+      "스시",
+      "일식"
+    ],
+    "keywords_en": [
+      "sushi",
+      "japanese",
+      "fish"
+    ]
+  },
+  {
+    "char": "🍜",
+    "name_ko": "라멘",
+    "name_en": "Steaming Bowl",
+    "category": "food",
+    "keywords_ko": [
+      "라멘",
+      "국수",
+      "면"
+    ],
+    "keywords_en": [
+      "ramen",
+      "noodles",
+      "soup"
+    ]
+  },
+  {
+    "char": "🍰",
+    "name_ko": "케이크",
+    "name_en": "Shortcake",
+    "category": "food",
+    "keywords_ko": [
+      "케이크",
+      "디저트",
+      "달콤"
+    ],
+    "keywords_en": [
+      "cake",
+      "dessert",
+      "sweet"
+    ]
+  },
+  {
+    "char": "🎂",
+    "name_ko": "생일 케이크",
+    "name_en": "Birthday Cake",
+    "category": "food",
+    "keywords_ko": [
+      "생일",
+      "케이크",
+      "축하"
+    ],
+    "keywords_en": [
+      "birthday",
+      "cake",
+      "celebration"
+    ]
+  },
+  {
+    "char": "🍦",
+    "name_ko": "아이스크림",
+    "name_en": "Soft Ice Cream",
+    "category": "food",
+    "keywords_ko": [
+      "아이스크림",
+      "여름",
+      "달콤"
+    ],
+    "keywords_en": [
+      "ice cream",
+      "summer",
+      "sweet"
+    ]
+  },
+  {
+    "char": "☕",
+    "name_ko": "커피",
+    "name_en": "Hot Beverage",
+    "category": "food",
+    "keywords_ko": [
+      "커피",
+      "따뜻한",
+      "카페"
+    ],
+    "keywords_en": [
+      "coffee",
+      "hot",
+      "cafe"
+    ]
+  },
+  {
+    "char": "🍵",
+    "name_ko": "차",
+    "name_en": "Teacup",
+    "category": "food",
+    "keywords_ko": [
+      "차",
+      "녹차",
+      "따뜻한"
+    ],
+    "keywords_en": [
+      "tea",
+      "green tea",
+      "hot"
+    ]
+  },
+  {
+    "char": "🧋",
+    "name_ko": "버블티",
+    "name_en": "Bubble Tea",
+    "category": "food",
+    "keywords_ko": [
+      "버블티",
+      "보바",
+      "밀크티"
+    ],
+    "keywords_en": [
+      "bubble tea",
+      "boba",
+      "milk tea"
+    ]
+  },
+  {
+    "char": "🍺",
+    "name_ko": "맥주",
+    "name_en": "Beer Mug",
+    "category": "food",
+    "keywords_ko": [
+      "맥주",
+      "술",
+      "건배"
+    ],
+    "keywords_en": [
+      "beer",
+      "drink",
+      "cheers"
+    ]
+  },
+  {
+    "char": "🍷",
+    "name_ko": "와인",
+    "name_en": "Wine Glass",
+    "category": "food",
+    "keywords_ko": [
+      "와인",
+      "포도주",
+      "술"
+    ],
+    "keywords_en": [
+      "wine",
+      "glass",
+      "drink"
+    ]
+  },
+  {
+    "char": "🚗",
+    "name_ko": "자동차",
+    "name_en": "Automobile",
+    "category": "travel",
+    "keywords_ko": [
+      "자동차",
+      "차",
+      "드라이브"
+    ],
+    "keywords_en": [
+      "car",
+      "automobile",
+      "drive"
+    ]
+  },
+  {
+    "char": "✈️",
+    "name_ko": "비행기",
+    "name_en": "Airplane",
+    "category": "travel",
+    "keywords_ko": [
+      "비행기",
+      "여행",
+      "비행"
+    ],
+    "keywords_en": [
+      "airplane",
+      "travel",
+      "flight"
+    ]
+  },
+  {
+    "char": "🚀",
+    "name_ko": "로켓",
+    "name_en": "Rocket",
+    "category": "travel",
+    "keywords_ko": [
+      "로켓",
+      "우주",
+      "발사"
+    ],
+    "keywords_en": [
+      "rocket",
+      "space",
+      "launch"
+    ]
+  },
+  {
+    "char": "🏠",
+    "name_ko": "집",
+    "name_en": "House",
+    "category": "travel",
+    "keywords_ko": [
+      "집",
+      "가정",
+      "홈"
+    ],
+    "keywords_en": [
+      "house",
+      "home",
+      "building"
+    ]
+  },
+  {
+    "char": "🏢",
+    "name_ko": "빌딩",
+    "name_en": "Office Building",
+    "category": "travel",
+    "keywords_ko": [
+      "빌딩",
+      "사무실",
+      "건물"
+    ],
+    "keywords_en": [
+      "building",
+      "office",
+      "work"
+    ]
+  },
+  {
+    "char": "🏖",
+    "name_ko": "해변",
+    "name_en": "Beach",
+    "category": "travel",
+    "keywords_ko": [
+      "해변",
+      "바다",
+      "휴가"
+    ],
+    "keywords_en": [
+      "beach",
+      "seaside",
+      "vacation"
+    ]
+  },
+  {
+    "char": "🌅",
+    "name_ko": "일출",
+    "name_en": "Sunrise",
+    "category": "travel",
+    "keywords_ko": [
+      "일출",
+      "해돋이",
+      "아침"
+    ],
+    "keywords_en": [
+      "sunrise",
+      "morning",
+      "dawn"
+    ]
+  },
+  {
+    "char": "🗼",
+    "name_ko": "도쿄 타워",
+    "name_en": "Tokyo Tower",
+    "category": "travel",
+    "keywords_ko": [
+      "타워",
+      "도쿄",
+      "관광"
+    ],
+    "keywords_en": [
+      "tower",
+      "tokyo",
+      "landmark"
+    ]
+  },
+  {
+    "char": "🏔",
+    "name_ko": "설산",
+    "name_en": "Snow-Capped Mountain",
+    "category": "travel",
+    "keywords_ko": [
+      "산",
+      "설산",
+      "등산"
+    ],
+    "keywords_en": [
+      "mountain",
+      "snow",
+      "hiking"
+    ]
+  },
+  {
+    "char": "📱",
+    "name_ko": "스마트폰",
+    "name_en": "Mobile Phone",
+    "category": "objects",
+    "keywords_ko": [
+      "스마트폰",
+      "핸드폰",
+      "전화"
+    ],
+    "keywords_en": [
+      "phone",
+      "mobile",
+      "smartphone"
+    ]
+  },
+  {
+    "char": "💻",
+    "name_ko": "노트북",
+    "name_en": "Laptop",
+    "category": "objects",
+    "keywords_ko": [
+      "노트북",
+      "컴퓨터",
+      "업무"
+    ],
+    "keywords_en": [
+      "laptop",
+      "computer",
+      "work"
+    ]
+  },
+  {
+    "char": "⌚",
+    "name_ko": "시계",
+    "name_en": "Watch",
+    "category": "objects",
+    "keywords_ko": [
+      "시계",
+      "손목시계",
+      "시간"
+    ],
+    "keywords_en": [
+      "watch",
+      "time",
+      "clock"
+    ]
+  },
+  {
+    "char": "📷",
+    "name_ko": "카메라",
+    "name_en": "Camera",
+    "category": "objects",
+    "keywords_ko": [
+      "카메라",
+      "사진",
+      "촬영"
+    ],
+    "keywords_en": [
+      "camera",
+      "photo",
+      "picture"
+    ]
+  },
+  {
+    "char": "💡",
+    "name_ko": "전구",
+    "name_en": "Light Bulb",
+    "category": "objects",
+    "keywords_ko": [
+      "전구",
+      "아이디어",
+      "영감"
+    ],
+    "keywords_en": [
+      "bulb",
+      "idea",
+      "light"
+    ]
+  },
+  {
+    "char": "🔑",
+    "name_ko": "열쇠",
+    "name_en": "Key",
+    "category": "objects",
+    "keywords_ko": [
+      "열쇠",
+      "키",
+      "잠금"
+    ],
+    "keywords_en": [
+      "key",
+      "lock",
+      "unlock"
+    ]
+  },
+  {
+    "char": "💰",
+    "name_ko": "돈 주머니",
+    "name_en": "Money Bag",
+    "category": "objects",
+    "keywords_ko": [
+      "돈",
+      "부자",
+      "월급"
+    ],
+    "keywords_en": [
+      "money",
+      "bag",
+      "rich"
+    ]
+  },
+  {
+    "char": "💎",
+    "name_ko": "보석",
+    "name_en": "Gem Stone",
+    "category": "objects",
+    "keywords_ko": [
+      "보석",
+      "다이아",
+      "귀중"
+    ],
+    "keywords_en": [
+      "gem",
+      "diamond",
+      "precious"
+    ]
+  },
+  {
+    "char": "📚",
+    "name_ko": "책",
+    "name_en": "Books",
+    "category": "objects",
+    "keywords_ko": [
+      "책",
+      "도서",
+      "공부"
+    ],
+    "keywords_en": [
+      "books",
+      "study",
+      "reading"
+    ]
+  },
+  {
+    "char": "✏️",
+    "name_ko": "연필",
+    "name_en": "Pencil",
+    "category": "objects",
+    "keywords_ko": [
+      "연필",
+      "쓰기",
+      "메모"
+    ],
+    "keywords_en": [
+      "pencil",
+      "write",
+      "memo"
+    ]
+  },
+  {
+    "char": "❤️",
+    "name_ko": "빨간 하트",
+    "name_en": "Red Heart",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "사랑",
+      "빨간"
+    ],
+    "keywords_en": [
+      "heart",
+      "love",
+      "red"
+    ]
+  },
+  {
+    "char": "🧡",
+    "name_ko": "주황 하트",
+    "name_en": "Orange Heart",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "주황",
+      "사랑"
+    ],
+    "keywords_en": [
+      "heart",
+      "orange",
+      "love"
+    ]
+  },
+  {
+    "char": "💛",
+    "name_ko": "노란 하트",
+    "name_en": "Yellow Heart",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "노란",
+      "우정"
+    ],
+    "keywords_en": [
+      "heart",
+      "yellow",
+      "friendship"
+    ]
+  },
+  {
+    "char": "💚",
+    "name_ko": "초록 하트",
+    "name_en": "Green Heart",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "초록",
+      "자연"
+    ],
+    "keywords_en": [
+      "heart",
+      "green",
+      "nature"
+    ]
+  },
+  {
+    "char": "💙",
+    "name_ko": "파란 하트",
+    "name_en": "Blue Heart",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "파란",
+      "신뢰"
+    ],
+    "keywords_en": [
+      "heart",
+      "blue",
+      "trust"
+    ]
+  },
+  {
+    "char": "💜",
+    "name_ko": "보라 하트",
+    "name_en": "Purple Heart",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "보라",
+      "BTS"
+    ],
+    "keywords_en": [
+      "heart",
+      "purple",
+      "BTS"
+    ]
+  },
+  {
+    "char": "🖤",
+    "name_ko": "검정 하트",
+    "name_en": "Black Heart",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "검정",
+      "어둠"
+    ],
+    "keywords_en": [
+      "heart",
+      "black",
+      "dark"
+    ]
+  },
+  {
+    "char": "🤍",
+    "name_ko": "흰 하트",
+    "name_en": "White Heart",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "흰",
+      "순수"
+    ],
+    "keywords_en": [
+      "heart",
+      "white",
+      "pure"
+    ]
+  },
+  {
+    "char": "💔",
+    "name_ko": "깨진 하트",
+    "name_en": "Broken Heart",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "깨진",
+      "하트",
+      "실연"
+    ],
+    "keywords_en": [
+      "broken",
+      "heart",
+      "breakup"
+    ]
+  },
+  {
+    "char": "💕",
+    "name_ko": "두 하트",
+    "name_en": "Two Hearts",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "두개",
+      "사랑"
+    ],
+    "keywords_en": [
+      "hearts",
+      "two",
+      "love"
+    ]
+  },
+  {
+    "char": "💖",
+    "name_ko": "반짝이 하트",
+    "name_en": "Sparkling Heart",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "반짝",
+      "사랑"
+    ],
+    "keywords_en": [
+      "heart",
+      "sparkle",
+      "love"
+    ]
+  },
+  {
+    "char": "💗",
+    "name_ko": "커지는 하트",
+    "name_en": "Growing Heart",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "커지는",
+      "사랑"
+    ],
+    "keywords_en": [
+      "heart",
+      "growing",
+      "love"
+    ]
+  },
+  {
+    "char": "💘",
+    "name_ko": "화살 하트",
+    "name_en": "Heart with Arrow",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "화살",
+      "큐피드"
+    ],
+    "keywords_en": [
+      "heart",
+      "arrow",
+      "cupid"
+    ]
+  },
+  {
+    "char": "💝",
+    "name_ko": "리본 하트",
+    "name_en": "Heart with Ribbon",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "하트",
+      "리본",
+      "선물"
+    ],
+    "keywords_en": [
+      "heart",
+      "ribbon",
+      "gift"
+    ]
+  },
+  {
+    "char": "✅",
+    "name_ko": "체크 완료",
+    "name_en": "Check Mark Button",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "체크",
+      "완료",
+      "확인"
+    ],
+    "keywords_en": [
+      "check",
+      "done",
+      "complete"
+    ]
+  },
+  {
+    "char": "❌",
+    "name_ko": "빨간 X",
+    "name_en": "Cross Mark",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "X",
+      "취소",
+      "아니오"
+    ],
+    "keywords_en": [
+      "cross",
+      "no",
+      "cancel"
+    ]
+  },
+  {
+    "char": "❗",
+    "name_ko": "느낌표",
+    "name_en": "Exclamation Mark",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "느낌표",
+      "주의",
+      "중요"
+    ],
+    "keywords_en": [
+      "exclamation",
+      "important",
+      "alert"
+    ]
+  },
+  {
+    "char": "❓",
+    "name_ko": "물음표",
+    "name_en": "Question Mark",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "물음표",
+      "질문",
+      "왜"
+    ],
+    "keywords_en": [
+      "question",
+      "why",
+      "what"
+    ]
+  },
+  {
+    "char": "⚠️",
+    "name_ko": "경고",
+    "name_en": "Warning",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "경고",
+      "주의",
+      "위험"
+    ],
+    "keywords_en": [
+      "warning",
+      "caution",
+      "danger"
+    ]
+  },
+  {
+    "char": "💯",
+    "name_ko": "백점",
+    "name_en": "Hundred Points",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "백점",
+      "완벽",
+      "최고"
+    ],
+    "keywords_en": [
+      "hundred",
+      "perfect",
+      "score"
+    ]
+  },
+  {
+    "char": "🔥",
+    "name_ko": "불",
+    "name_en": "Fire",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "불",
+      "핫",
+      "인기"
+    ],
+    "keywords_en": [
+      "fire",
+      "hot",
+      "lit",
+      "trending"
+    ]
+  },
+  {
+    "char": "✨",
+    "name_ko": "반짝임",
+    "name_en": "Sparkles",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "반짝",
+      "빛",
+      "새로운"
+    ],
+    "keywords_en": [
+      "sparkle",
+      "shine",
+      "new"
+    ]
+  },
+  {
+    "char": "⭐",
+    "name_ko": "별",
+    "name_en": "Star",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "별",
+      "스타",
+      "인기"
+    ],
+    "keywords_en": [
+      "star",
+      "favorite",
+      "rating"
+    ]
+  },
+  {
+    "char": "🌟",
+    "name_ko": "빛나는 별",
+    "name_en": "Glowing Star",
+    "category": "symbols_emoji",
+    "keywords_ko": [
+      "빛나는",
+      "별",
+      "반짝"
+    ],
+    "keywords_en": [
+      "glowing",
+      "star",
+      "shine"
+    ]
+  },
+  {
+    "char": "🌸",
+    "name_ko": "벚꽃",
+    "name_en": "Cherry Blossom",
+    "category": "nature",
+    "keywords_ko": [
+      "벚꽃",
+      "봄",
+      "꽃"
+    ],
+    "keywords_en": [
+      "cherry blossom",
+      "spring",
+      "flower"
+    ]
+  },
+  {
+    "char": "🌹",
+    "name_ko": "장미",
+    "name_en": "Rose",
+    "category": "nature",
+    "keywords_ko": [
+      "장미",
+      "사랑",
+      "빨간"
+    ],
+    "keywords_en": [
+      "rose",
+      "love",
+      "red"
+    ]
+  },
+  {
+    "char": "🌻",
+    "name_ko": "해바라기",
+    "name_en": "Sunflower",
+    "category": "nature",
+    "keywords_ko": [
+      "해바라기",
+      "노란",
+      "여름"
+    ],
+    "keywords_en": [
+      "sunflower",
+      "yellow",
+      "summer"
+    ]
+  },
+  {
+    "char": "🌷",
+    "name_ko": "튤립",
+    "name_en": "Tulip",
+    "category": "nature",
+    "keywords_ko": [
+      "튤립",
+      "봄",
+      "꽃"
+    ],
+    "keywords_en": [
+      "tulip",
+      "spring",
+      "flower"
+    ]
+  },
+  {
+    "char": "🌲",
+    "name_ko": "소나무",
+    "name_en": "Evergreen Tree",
+    "category": "nature",
+    "keywords_ko": [
+      "소나무",
+      "나무",
+      "숲"
+    ],
+    "keywords_en": [
+      "pine",
+      "tree",
+      "forest"
+    ]
+  },
+  {
+    "char": "🍀",
+    "name_ko": "네잎클로버",
+    "name_en": "Four Leaf Clover",
+    "category": "nature",
+    "keywords_ko": [
+      "클로버",
+      "행운",
+      "네잎"
+    ],
+    "keywords_en": [
+      "clover",
+      "luck",
+      "four leaf"
+    ]
+  },
+  {
+    "char": "🍁",
+    "name_ko": "단풍잎",
+    "name_en": "Maple Leaf",
+    "category": "nature",
+    "keywords_ko": [
+      "단풍",
+      "가을",
+      "빨간"
+    ],
+    "keywords_en": [
+      "maple",
+      "autumn",
+      "fall"
+    ]
+  },
+  {
+    "char": "☀️",
+    "name_ko": "태양",
+    "name_en": "Sun",
+    "category": "nature",
+    "keywords_ko": [
+      "태양",
+      "해",
+      "맑음"
+    ],
+    "keywords_en": [
+      "sun",
+      "sunny",
+      "bright"
+    ]
+  },
+  {
+    "char": "🌙",
+    "name_ko": "초승달",
+    "name_en": "Crescent Moon",
+    "category": "nature",
+    "keywords_ko": [
+      "달",
+      "초승달",
+      "밤"
+    ],
+    "keywords_en": [
+      "moon",
+      "crescent",
+      "night"
+    ]
+  },
+  {
+    "char": "🌈",
+    "name_ko": "무지개",
+    "name_en": "Rainbow",
+    "category": "nature",
+    "keywords_ko": [
+      "무지개",
+      "다양",
+      "아름다움"
+    ],
+    "keywords_en": [
+      "rainbow",
+      "colorful",
+      "beautiful"
+    ]
+  },
+  {
+    "char": "❄️",
+    "name_ko": "눈송이",
+    "name_en": "Snowflake",
+    "category": "nature",
+    "keywords_ko": [
+      "눈",
+      "겨울",
+      "추위"
+    ],
+    "keywords_en": [
+      "snow",
+      "winter",
+      "cold"
+    ]
+  },
+  {
+    "char": "🌊",
+    "name_ko": "파도",
+    "name_en": "Water Wave",
+    "category": "nature",
+    "keywords_ko": [
+      "파도",
+      "바다",
+      "물"
+    ],
+    "keywords_en": [
+      "wave",
+      "ocean",
+      "water"
+    ]
+  },
+  {
+    "char": "⚽",
+    "name_ko": "축구공",
+    "name_en": "Soccer Ball",
+    "category": "activities",
+    "keywords_ko": [
+      "축구",
+      "공",
+      "스포츠"
+    ],
+    "keywords_en": [
+      "soccer",
+      "football",
+      "sport"
+    ]
+  },
+  {
+    "char": "🏀",
+    "name_ko": "농구공",
+    "name_en": "Basketball",
+    "category": "activities",
+    "keywords_ko": [
+      "농구",
+      "공",
+      "NBA"
+    ],
+    "keywords_en": [
+      "basketball",
+      "sport",
+      "NBA"
+    ]
+  },
+  {
+    "char": "🎾",
+    "name_ko": "테니스",
+    "name_en": "Tennis",
+    "category": "activities",
+    "keywords_ko": [
+      "테니스",
+      "공",
+      "라켓"
+    ],
+    "keywords_en": [
+      "tennis",
+      "ball",
+      "racket"
+    ]
+  },
+  {
+    "char": "🏆",
+    "name_ko": "트로피",
+    "name_en": "Trophy",
+    "category": "activities",
+    "keywords_ko": [
+      "트로피",
+      "우승",
+      "1등"
+    ],
+    "keywords_en": [
+      "trophy",
+      "winner",
+      "champion"
+    ]
+  },
+  {
+    "char": "🥇",
+    "name_ko": "금메달",
+    "name_en": "Gold Medal",
+    "category": "activities",
+    "keywords_ko": [
+      "금메달",
+      "1등",
+      "최고"
+    ],
+    "keywords_en": [
+      "gold",
+      "medal",
+      "first"
+    ]
+  },
+  {
+    "char": "🎯",
+    "name_ko": "과녁",
+    "name_en": "Bullseye",
+    "category": "activities",
+    "keywords_ko": [
+      "과녁",
+      "목표",
+      "정확"
+    ],
+    "keywords_en": [
+      "target",
+      "bullseye",
+      "goal"
+    ]
+  },
+  {
+    "char": "🎮",
+    "name_ko": "게임 컨트롤러",
+    "name_en": "Video Game",
+    "category": "activities",
+    "keywords_ko": [
+      "게임",
+      "조이스틱",
+      "플레이"
+    ],
+    "keywords_en": [
+      "game",
+      "controller",
+      "play"
+    ]
+  },
+  {
+    "char": "🎨",
+    "name_ko": "팔레트",
+    "name_en": "Artist Palette",
+    "category": "activities",
+    "keywords_ko": [
+      "팔레트",
+      "미술",
+      "그림"
+    ],
+    "keywords_en": [
+      "art",
+      "palette",
+      "paint"
+    ]
+  },
+  {
+    "char": "🎵",
+    "name_ko": "음표",
+    "name_en": "Musical Note",
+    "category": "activities",
+    "keywords_ko": [
+      "음표",
+      "음악",
+      "노래"
+    ],
+    "keywords_en": [
+      "music",
+      "note",
+      "song"
+    ]
+  },
+  {
+    "char": "🎤",
+    "name_ko": "마이크",
+    "name_en": "Microphone",
+    "category": "activities",
+    "keywords_ko": [
+      "마이크",
+      "노래",
+      "공연"
+    ],
+    "keywords_en": [
+      "microphone",
+      "sing",
+      "karaoke"
+    ]
+  },
+  {
+    "char": "🎬",
+    "name_ko": "클래퍼 보드",
+    "name_en": "Clapper Board",
+    "category": "activities",
+    "keywords_ko": [
+      "영화",
+      "촬영",
+      "감독"
+    ],
+    "keywords_en": [
+      "movie",
+      "film",
+      "action"
+    ]
+  }
+]
